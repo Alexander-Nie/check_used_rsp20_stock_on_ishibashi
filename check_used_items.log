@@ -27138,3 +27138,11 @@
 12-01-2026 15:47:20 - 已保存抓取HTML: debug_html/rsp20_search_20261202_004720.html 以及 debug_html/latest_rsp20_search.html
 12-01-2026 15:47:20 - 12-02-2026 00:47:20: Used RSP20 has stock: 2
 12-01-2026 15:47:21 - 发送每日汇总: 共2件商品
+12-02-2026 13:31:39 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 99328
+12-02-2026 13:31:39 - 已保存抓取HTML: debug_html/rsp20_search_20261202_223139.html 以及 debug_html/latest_rsp20_search.html
+12-02-2026 13:31:39 - 12-02-2026 22:31:39: Used RSP20 has stock: 2
+12-02-2026 13:31:40 - 变动通知: 💰 价格变动:
+标题: 【中古】YAMAHA / 60th Anniversary REVSTAR - RSP20B 60TH Noble Black Burst 【値下げ】 【御茶ノ水本店FINEST GUITA…
+¥538,000 -> ¥498,000
+御茶ノ水本店 FINEST GUITARS
+链接: https://store.ishibashi.co.jp/view/item/000000189049
