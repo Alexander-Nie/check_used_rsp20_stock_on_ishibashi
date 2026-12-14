@@ -27226,3 +27226,6 @@
 12-13-2026 18:48:38 - 已保存抓取HTML: debug_html/rsp20_search_20261214_034838.html 以及 debug_html/latest_rsp20_search.html
 12-13-2026 18:48:38 - 12-14-2026 03:48:38: Used RSP20 has stock: 1
 12-13-2026 18:48:40 - 发送每日汇总: 共1件商品
+12-14-2026 08:28:15 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 100072
+12-14-2026 08:28:15 - 已保存抓取HTML: debug_html/rsp20_search_20261214_172815.html 以及 debug_html/latest_rsp20_search.html
+12-14-2026 08:28:15 - 12-14-2026 17:28:15: Used RSP20 has stock: 1
