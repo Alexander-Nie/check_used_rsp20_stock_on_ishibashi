@@ -27247,3 +27247,6 @@
 12-17-2026 09:32:48 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 100072
 12-17-2026 09:32:48 - 已保存抓取HTML: debug_html/rsp20_search_20261217_183248.html 以及 debug_html/latest_rsp20_search.html
 12-17-2026 09:32:48 - 12-17-2026 18:32:48: Used RSP20 has stock: 1
+12-17-2026 16:15:17 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 503, length 770
+12-17-2026 16:15:17 - 已保存抓取HTML: debug_html/rsp20_search_20261218_011517.html 以及 debug_html/latest_rsp20_search.html
+12-17-2026 16:15:17 - 执行过程中出错: HTTP 503
