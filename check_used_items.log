@@ -27318,3 +27318,11 @@
 12-22-2026 05:28:42 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 100072
 12-22-2026 05:28:42 - 已保存抓取HTML: debug_html/rsp20_search_20261222_142842.html 以及 debug_html/latest_rsp20_search.html
 12-22-2026 05:28:42 - 12-22-2026 14:28:42: Used RSP20 has stock: 1
+12-22-2026 13:27:16 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 99539
+12-22-2026 13:27:16 - 已保存抓取HTML: debug_html/rsp20_search_20261222_222716.html 以及 debug_html/latest_rsp20_search.html
+12-22-2026 13:27:16 - 12-22-2026 22:27:16: Used RSP20 has stock: 1
+12-22-2026 13:27:18 - 变动通知: 💰 价格变动:
+标题: 【中古】YAMAHA / RS820CR / REVSTAR BBL 【新宿店】【12/22 値下げ！】
+¥99,800 -> ¥89,800
+新宿店
+链接: https://store.ishibashi.co.jp/view/item/000000192665
