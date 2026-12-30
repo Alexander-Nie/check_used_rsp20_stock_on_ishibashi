@@ -27432,3 +27432,6 @@
 价格: ¥89,800
 新宿店
 链接: https://store.ishibashi.co.jp/view/item/000000192665
+12-30-2026 10:15:53 - GET https://store.ishibashi.co.jp/search?q=YAMAHA%E3%80%80RSP20 -> status 200, length 97554
+12-30-2026 10:15:53 - 已保存抓取HTML: debug_html/rsp20_search_20261230_191553.html 以及 debug_html/latest_rsp20_search.html
+12-30-2026 10:15:53 - 12-30-2026 19:15:53: Used RSP20 has stock: 1
